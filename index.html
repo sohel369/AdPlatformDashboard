@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Advertising Management Dashboard - Monitor campaigns, track performance, and manage your advertising strategy">
+  <title>Dashboard | Advertising Platform</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Sidebar Navigation -->
+  <nav class="sidebar-nav">
+    <div class="sidebar-logo">AdPlatform</div>
+    <ul class="nav-menu">
+      <li class="nav-item">
+        <a href="index.html" class="nav-link active">
+          <span class="nav-icon">📊</span>
+          Dashboard
+        </a>
+      </li>
+      <li class="nav-item">
+        <a href="#campaigns" class="nav-link">
+          <span class="nav-icon">📢</span>
+          Campaigns
+        </a>
+      </li>
+      <li class="nav-item">
+        <a href="create-campaign.html" class="nav-link">
+          <span class="nav-icon">➕</span>
+          Create Campaign
+        </a>
+      </li>
+      <li class="nav-item">
+        <a href="analytics.html" class="nav-link">
+          <span class="nav-icon">📈</span>
+          Analytics
+        </a>
+      </li>
+      <li class="nav-item">
+        <a href="#billing" class="nav-link">
+          <span class="nav-icon">💳</span>
+          Billing
+        </a>
+      </li>
+      <li class="nav-item">
+        <a href="#notifications" class="nav-link">
+          <span class="nav-icon">🔔</span>
+          Notifications
+        </a>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- Main Content Area -->
+  <main class="main-content">
+    <!-- Top Header -->
+    <header class="top-header">
+      <h1 class="page-title">Dashboard</h1>
+      <div class="header-actions">
+        <button class="btn-icon" aria-label="Settings">⚙️</button>
+        <button class="btn-icon" aria-label="Notifications">🔔</button>
+        <a href="create-campaign.html" class="btn btn-primary">
+          <span>➕</span>
+          Create New Campaign
+        </a>
+      </div>
+    </header>
+
+    <!-- KPI Cards Grid -->
+    <section class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-label">Total Spend</div>
+        <div class="kpi-value">$24,580</div>
+        <div class="kpi-change positive">
+          <span>↑</span> 12.5% from last month
+        </div>
+      </div>
+
+      <div class="kpi-card">
+        <div class="kpi-label">Impressions</div>
+        <div class="kpi-value">1.2M</div>
+        <div class="kpi-change positive">
+          <span>↑</span> 8.3% from last month
+        </div>
+      </div>
+
+      <div class="kpi-card">
+        <div class="kpi-label">Click-Through Rate</div>
+        <div class="kpi-value">3.47%</div>
+        <div class="kpi-change positive">
+          <span>↑</span> 0.5% from last month
+        </div>
+      </div>
+
+      <div class="kpi-card">
+        <div class="kpi-label">Budget Remaining</div>
+        <div class="kpi-value">$15,420</div>
+        <div class="kpi-change negative">
+          <span>↓</span> 38.6% utilized
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Dashboard Grid -->
+    <div class="grid-2">
+      <!-- Active Campaigns Card -->
+      <div class="card">
+        <h2 class="card-header">Active Campaigns (5)</h2>
+        <div class="activity-list">
+          <div class="activity-item">
+            <div class="activity-info">
+              <div class="activity-title">Summer Sale 2024</div>
+              <div class="activity-meta">Budget: $5,000 • Started 3 days ago</div>
+            </div>
+            <span class="activity-status status-success">Active</span>
+          </div>
+          <div class="activity-item">
+            <div class="activity-info">
+              <div class="activity-title">Product Launch - Mobile App</div>
+              <div class="activity-meta">Budget: $8,500 • Started 1 week ago</div>
+            </div>
+            <span class="activity-status status-success">Active</span>
+          </div>
+          <div class="activity-item">
+            <div class="activity-info">
+              <div class="activity-title">Holiday Campaign</div>
+              <div class="activity-meta">Budget: $12,000 • Started 2 weeks ago</div>
+            </div>
+            <span class="activity-status status-success">Active</span>
+          </div>
+          <div class="activity-item">
+            <div class="activity-info">
+              <div class="activity-title">Brand Awareness - Q4</div>
+              <div class="activity-meta">Budget: $3,200 • Started 5 days ago</div>
+            </div>
+            <span class="activity-status status-pending">Review</span>
+          </div>
+          <div class="activity-item">
+            <div class="activity-info">
+              <div class="activity-title">Retargeting Campaign</div>
+              <div class="activity-meta">Budget: $2,500 • Started yesterday</div>
+            </div>
+            <span class="activity-status status-success">Active</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Recent Activity Card -->
+      <div class="card">
+        <h2 class="card-header">Recent Activity</h2>
+        <div class="activity-list">
+          <div class="activity-item">
+            <div class="activity-info">
+              <div class="activity-title">Campaign "Summer Sale 2024" received 15K impressions</div>
+              <div class="activity-meta">2 hours ago</div>
+            </div>
+          </div>
+          <div class="activity-item">
+            <div class="activity-info">
+              <div class="activity-title">Budget alert: "Product Launch" at 75% spend</div>
+              <div class="activity-meta">5 hours ago</div>
+            </div>
+          </div>
+          <div class="activity-item">
+            <div class="activity-info">
+              <div class="activity-title">New campaign "Brand Awareness - Q4" submitted for review</div>
+              <div class="activity-meta">1 day ago</div>
+            </div>
+          </div>
+          <div class="activity-item">
+            <div class="activity-info">
+              <div class="activity-title">Payment processed: $2,450 for November billing</div>
+              <div class="activity-meta">2 days ago</div>
+            </div>
+          </div>
+          <div class="activity-item">
+            <div class="activity-info">
+              <div class="activity-title">Campaign "Holiday Campaign" CTR increased to 4.2%</div>
+              <div class="activity-meta">3 days ago</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Performance Overview -->
+    <div class="card" style="margin-top: 24px;">
+      <h2 class="card-header">Quick Actions</h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-top: 16px;">
+        <a href="create-campaign.html" class="btn btn-primary" style="padding: 20px;">
+          <span style="font-size: 24px;">➕</span>
+          <span>Create Campaign</span>
+        </a>
+        <a href="geo-targeting.html" class="btn btn-secondary" style="padding: 20px;">
+          <span style="font-size: 24px;">🎯</span>
+          <span>Geo Targeting</span>
+        </a>
+        <a href="pricing.html" class="btn btn-secondary" style="padding: 20px;">
+          <span style="font-size: 24px;">💰</span>
+          <span>View Pricing</span>
+        </a>
+        <a href="analytics.html" class="btn btn-secondary" style="padding: 20px;">
+          <span style="font-size: 24px;">📊</span>
+          <span>View Analytics</span>
+        </a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

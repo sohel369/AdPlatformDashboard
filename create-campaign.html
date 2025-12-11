@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Create and launch new advertising campaigns with drag-and-drop media upload and ad preview">
+    <title>Create Campaign | Advertising Platform</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Sidebar Navigation -->
+    <nav class="sidebar-nav">
+        <div class="sidebar-logo">AdPlatform</div>
+        <ul class="nav-menu">
+            <li class="nav-item">
+                <a href="index.html" class="nav-link">
+                    <span class="nav-icon">📊</span>
+                    Dashboard
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="#campaigns" class="nav-link">
+                    <span class="nav-icon">📢</span>
+                    Campaigns
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="create-campaign.html" class="nav-link active">
+                    <span class="nav-icon">➕</span>
+                    Create Campaign
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="analytics.html" class="nav-link">
+                    <span class="nav-icon">📈</span>
+                    Analytics
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="#billing" class="nav-link">
+                    <span class="nav-icon">💳</span>
+                    Billing
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="#notifications" class="nav-link">
+                    <span class="nav-icon">🔔</span>
+                    Notifications
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+        <!-- Top Header -->
+        <header class="top-header">
+            <h1 class="page-title">Create New Campaign</h1>
+            <div class="header-actions">
+                <button class="btn btn-secondary">Save as Draft</button>
+                <button class="btn btn-primary">Launch Campaign</button>
+            </div>
+        </header>
+
+        <!-- Campaign Form -->
+        <section class="card">
+            <h2 class="card-header">Campaign Details</h2>
+            <div class="grid-2">
+                <div class="form-group">
+                    <label for="campaign-name" class="form-label">Campaign Name *</label>
+                    <input type="text" id="campaign-name" class="form-input" placeholder="Enter campaign name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="campaign-budget" class="form-label">Total Budget *</label>
+                    <input type="text" id="campaign-budget" class="form-input" placeholder="$10,000" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="start-date" class="form-label">Start Date *</label>
+                    <input type="date" id="start-date" class="form-input" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="end-date" class="form-label">End Date *</label>
+                    <input type="date" id="end-date" class="form-input" required>
+                </div>
+            </div>
+        </section>
+
+        <!-- Media Upload Section -->
+        <section class="card" style="margin-top: 24px;">
+            <h2 class="card-header">Upload Creative Assets</h2>
+            <div class="upload-zone">
+                <div class="upload-icon">📎</div>
+                <div class="upload-text">Drag and drop your files here</div>
+                <div class="upload-subtext">Supports: GIF, JPG, PNG, MP4, MOV (Max 50MB)</div>
+                <button class="btn btn-primary" style="margin-top: 16px;">Browse Files</button>
+            </div>
+        </section>
+
+        <!-- Ad Preview Section -->
+        <section class="card" style="margin-top: 24px;">
+            <h2 class="card-header">Ad Preview - Desktop Sizes</h2>
+            <div class="preview-grid">
+                <div class="preview-frame">
+                    <div class="preview-label">Leaderboard (728×90)</div>
+                    <div class="preview-container" style="height: 90px;">
+                        <span>Preview Area - 728×90</span>
+                    </div>
+                </div>
+
+                <div class="preview-frame">
+                    <div class="preview-label">Medium Rectangle (300×250)</div>
+                    <div class="preview-container" style="height: 250px;">
+                        <span>Preview Area - 300×250</span>
+                    </div>
+                </div>
+
+                <div class="preview-frame">
+                    <div class="preview-label">Wide Skyscraper (160×600)</div>
+                    <div class="preview-container" style="height: 300px;">
+                        <span>Preview Area - 160×600</span>
+                    </div>
+                </div>
+
+                <div class="preview-frame">
+                    <div class="preview-label">Large Rectangle (336×280)</div>
+                    <div class="preview-container" style="height: 280px;">
+                        <span>Preview Area - 336×280</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mobile Ad Preview Section -->
+        <section class="card" style="margin-top: 24px;">
+            <h2 class="card-header">Ad Preview - Mobile Sizes</h2>
+            <div class="preview-grid">
+                <div class="preview-frame">
+                    <div class="preview-label">Mobile Banner (320×50)</div>
+                    <div class="preview-container" style="height: 50px;">
+                        <span>Preview Area - 320×50</span>
+                    </div>
+                </div>
+
+                <div class="preview-frame">
+                    <div class="preview-label">Mobile Medium Rectangle (300×250)</div>
+                    <div class="preview-container" style="height: 250px;">
+                        <span>Preview Area - 300×250</span>
+                    </div>
+                </div>
+
+                <div class="preview-frame">
+                    <div class="preview-label">Mobile Large Banner (320×100)</div>
+                    <div class="preview-container" style="height: 100px;">
+                        <span>Preview Area - 320×100</span>
+                    </div>
+                </div>
+
+                <div class="preview-frame">
+                    <div class="preview-label">Mobile Interstitial (320×480)</div>
+                    <div class="preview-container" style="height: 300px;">
+                        <span>Preview Area - 320×480</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ad Copy Editor -->
+        <section class="card" style="margin-top: 24px;">
+            <h2 class="card-header">Ad Copy & Text Editor</h2>
+
+            <div class="form-group">
+                <label for="headline" class="form-label">Headline *</label>
+                <input type="text" id="headline" class="form-input"
+                    placeholder="Enter compelling headline (max 80 characters)" maxlength="80" required>
+            </div>
+
+            <div class="form-group">
+                <label for="description" class="form-label">Description *</label>
+                <textarea id="description" class="form-input" placeholder="Enter ad description (max 200 characters)"
+                    maxlength="200" rows="4" style="resize: vertical; font-family: inherit;" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="cta-text" class="form-label">Call-to-Action Text *</label>
+                <input type="text" id="cta-text" class="form-input"
+                    placeholder="e.g., Shop Now, Learn More, Get Started" maxlength="20" required>
+            </div>
+
+            <div class="form-group">
+                <label for="destination-url" class="form-label">Destination URL *</label>
+                <input type="url" id="destination-url" class="form-input" placeholder="https://your-landing-page.com"
+                    required>
+            </div>
+        </section>
+
+        <!-- Targeting Options -->
+        <section class="card" style="margin-top: 24px;">
+            <h2 class="card-header">Targeting Options</h2>
+            <div class="grid-2">
+                <div class="form-group">
+                    <label for="audience" class="form-label">Target Audience</label>
+                    <select id="audience" class="form-input">
+                        <option>All Users</option>
+                        <option>New Visitors</option>
+                        <option>Returning Customers</option>
+                        <option>Custom Segment</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="device" class="form-label">Device Targeting</label>
+                    <select id="device" class="form-input">
+                        <option>All Devices</option>
+                        <option>Desktop Only</option>
+                        <option>Mobile Only</option>
+                        <option>Tablet Only</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="age-range" class="form-label">Age Range</label>
+                    <select id="age-range" class="form-input">
+                        <option>All Ages</option>
+                        <option>18-24</option>
+                        <option>25-34</option>
+                        <option>35-44</option>
+                        <option>45-54</option>
+                        <option>55+</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">Geographic Targeting</label>
+                    <a href="geo-targeting.html" class="btn btn-secondary" style="width: 100%;">
+                        <span>🎯</span>
+                        Configure Geo-Targeting
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Action Buttons -->
+        <div style="margin-top: 32px; display: flex; gap: 16px; justify-content: flex-end;">
+            <button class="btn btn-secondary">Cancel</button>
+            <button class="btn btn-secondary">Save as Draft</button>
+            <button class="btn btn-primary">Review & Launch Campaign</button>
+        </div>
+    </main>
+</body>
+
+</html>

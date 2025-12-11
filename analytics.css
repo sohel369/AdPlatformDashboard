@@ -1,0 +1,22 @@
+/* Analytics Specific Styles */
+.chart-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: var(--spacing-lg);
+  margin-top: var(--spacing-lg);
+}
+
+.chart-grid .card {
+  padding: var(--spacing-lg);
+}
+
+.chart-grid canvas {
+  margin-top: var(--spacing-md);
+  max-height: 300px;
+}
+
+@media (max-width: 768px) {
+  .chart-grid {
+    grid-template-columns: 1fr;
+  }
+}

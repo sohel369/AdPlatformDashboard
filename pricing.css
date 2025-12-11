@@ -1,0 +1,61 @@
+/* Pricing Specific Styles */
+.calculator-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--spacing-lg);
+  margin-top: var(--spacing-md);
+}
+
+.slider-value-display {
+  text-align: center;
+  margin-top: var(--spacing-sm);
+  font-weight: 700;
+  color: var(--primary);
+  font-size: var(--font-size-lg);
+}
+
+.pricing-result-card {
+  background: linear-gradient(135deg, var(--primary-light) 0%, var(--bg-white) 100%);
+  border: 2px solid var(--primary);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-xl);
+  box-shadow: var(--shadow-lg);
+}
+
+.cost-breakdown {
+  background: white;
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-md);
+  margin-top: var(--spacing-md);
+}
+
+.cost-row {
+  display: flex;
+  justify-content: space-between;
+  padding: var(--spacing-sm) 0;
+  border-bottom: 1px solid var(--border);
+  font-size: var(--font-size-md);
+}
+
+. cost-row:last-child {
+  border-bottom: none;
+}
+
+.discount-row {
+  color: var(--success);
+  font-weight: 600;
+}
+
+.total-row {
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+  color: var(--primary);
+  padding-top: var(--spacing-md);
+  margin-top: var(--spacing-sm);
+  border-top: 2px solid var(--border);
+}
+
+.btn-lg {
+  padding: var(--spacing-md) var(--spacing-xl);
+  font-size: var(--font-size-lg);
+}

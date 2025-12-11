@@ -1,0 +1,19 @@
+{
+  "name": "advertising-platform-ui",
+  "version": "1.0.0",
+  "description": "Production-ready SaaS advertising management dashboard",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx -y live-server --port=3000 --open=/ --no-browser",
+    "dev": "npx -y live-server --port=3000 --open=/",
+    "serve": "npx -y http-server -p 3000 -o"
+  },
+  "keywords": [
+    "advertising",
+    "dashboard",
+    "saas",
+    "react-compatible"
+  ],
+  "author": "",
+  "license": "MIT"
+}

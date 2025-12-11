@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Configure geographic targeting for your advertising campaigns">
+    <title>Geo-Targeting | Advertising Platform</title>
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="geo-targeting.css">
+</head>
+
+<body>
+    <!-- Sidebar Navigation -->
+    <nav class="sidebar-nav">
+        <div class="sidebar-logo">
+            <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+            </svg>
+            AdPlatform
+        </div>
+        <ul class="nav-menu">
+            <li class="nav-item">
+                <a href="dashboard.html" class="nav-link">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <rect x="3" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="14" width="7" height="7"></rect>
+                        <rect x="3" y="14" width="7" height="7"></rect>
+                    </svg>
+                    Dashboard
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="campaign-creation.html" class="nav-link">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="12" y1="8" x2="12" y2="16"></line>
+                        <line x1="8" y1="12" x2="16" y2="12"></line>
+                    </svg>
+                    Create Campaign
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="geo-targeting.html" class="nav-link active">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                        <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    Geo-Targeting
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="pricing.html" class="nav-link">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <line x1="12" y1="1" x2="12" y2="23"></line>
+                        <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                    </svg>
+                    Pricing
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="analytics.html" class="nav-link">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <line x1="18" y1="20" x2="18" y2="10"></line>
+                        <line x1="12" y1="20" x2="12" y2="4"></line>
+                        <line x1="6" y1="20" x2="6" y2="14"></line>
+                    </svg>
+                    Analytics
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+        <!-- Top Header -->
+        <header class="top-header">
+            <h1 class="page-title">Geographic Targeting</h1>
+            <div class="header-actions">
+                <button class="btn btn-secondary" id="reset-btn">Reset</button>
+                <button class="btn btn-primary" id="apply-btn">Apply Settings</button>
+            </div>
+        </header>
+
+        <!-- Two-Column Layout -->
+        <div class="grid-2">
+            <!-- Left Column: Map Container -->
+            <div class="card map-card">
+                <h2 class="card-header">Target Area Map</h2>
+                <div class="map-container" id="map-container">
+                    <canvas id="map-canvas" width="600" height="400"></canvas>
+                </div>
+                <div class="map-info mt-md">
+                    <div class="info-row">
+                        <span class="info-label">Coverage Radius:</span>
+                        <span class="info-value" id="radius-display">30 miles</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">Estimated Reach:</span>
+                        <span class="info-value" id="reach-display">2.4M users</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Settings -->
+            <div>
+                <div class="card">
+                    <h2 class="card-header">Location Settings</h2>
+
+                    <div class="form-group">
+                        <label for="postcode" class="form-label">Primary Postcode / Zip Code *</label>
+                        <input type="text" id="postcode" class="form-input"
+                            placeholder="Enter postcode (e.g., 10001, SW1A 1AA)">
+                        <small class="text-muted">Center point of your targeting radius</small>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="slider-header">
+                            <label class="form-label">Target Radius (miles)</label>
+                            <span class="slider-value" id="slider-value">30</span>
+                        </div>
+                        <input type="range" class="radius-slider" id="radius-slider" min="5" max="100" value="30">
+                        <div class="slider-labels">
+                            <span>5 miles</span>
+                            <span>100 miles</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mt-lg">
+                    <h2 class="card-header">Coverage Statistics</h2>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-label">Estimated Reach</div>
+                            <div class="stat-value" id="stat-reach">2,400,000 users</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-label">Coverage Area</div>
+                            <div class="stat-value" id="stat-area">2,827 sq mi</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-label">Population Density</div>
+                            <div class="stat-value">High</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mt-lg">
+                    <h2 class="card-header">Quick Tips</h2>
+                    <div class="tip-box">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <path d="M12 16v-4"></path>
+                            <path d="M12 8h.01"></path>
+                        </svg>
+                        <div class="tip-text">
+                            A 30-mile radius in this region provides optimal reach while maintaining targeting
+                            precision.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="geo-targeting.js"></script>
+</body>
+
+</html>

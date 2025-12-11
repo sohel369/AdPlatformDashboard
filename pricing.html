@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing | Advertising Platform</title>
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="pricing.css">
+</head>
+
+<body>
+    <nav class="sidebar-nav">
+        <div class="sidebar-logo">
+            <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+            </svg>
+            AdPlatform
+        </div>
+        <ul class="nav-menu">
+            <li class="nav-item"><a href="dashboard.html" class="nav-link"><svg class="nav-icon" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor">
+                        <rect x="3" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="14" width="7" height="7"></rect>
+                        <rect x="3" y="14" width="7" height="7"></rect>
+                    </svg>Dashboard</a></li>
+            <li class="nav-item"><a href="campaign-creation.html" class="nav-link"><svg class="nav-icon"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="12" y1="8" x2="12" y2="16"></line>
+                        <line x1="8" y1="12" x2="16" y2="12"></line>
+                    </svg>Create Campaign</a></li>
+            <li class="nav-item"><a href="geo-targeting.html" class="nav-link"><svg class="nav-icon" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                        <circle cx="12" cy="10" r="3"></circle>
+                    </svg>Geo-Targeting</a></li>
+            <li class="nav-item"><a href="pricing.html" class="nav-link active"><svg class="nav-icon"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <line x1="12" y1="1" x2="12" y2="23"></line>
+                        <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                    </svg>Pricing</a></li>
+            <li class="nav-item"><a href="analytics.html" class="nav-link"><svg class="nav-icon" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor">
+                        <line x1="18" y1="20" x2="18" y2="10"></line>
+                        <line x1="12" y1="20" x2="12" y2="4"></line>
+                        <line x1="6" y1="20" x2="6" y2="14"></line>
+                    </svg>Analytics</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        <header class="top-header">
+            <h1 class="page-title">Pricing Calculator</h1>
+        </header>
+
+        <div class="card">
+            <h2 class="card-header">Configure Your Campaign</h2>
+            <div class="calculator-grid">
+                <div class="form-group">
+                    <label class="form-label">Target Radius (miles)</label>
+                    <input type="range" id="radius-input" class="radius-slider" min="5" max="50" value="30">
+                    <div class="slider-value-display"><span id="radius-value">30</span> miles</div>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Campaign Duration</label>
+                    <select id="duration-select" class="form-select">
+                        <option value="3">3 months</option>
+                        <option value="6">6 months (15% discount)</option>
+                        <option value="12">12 months (25% discount)</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <div class="pricing-result-card mt-lg">
+            <h2 class="card-header">Total Cost Breakdown</h2>
+            <div class="cost-breakdown">
+                <div class="cost-row"><span>Base Fee:</span><span id="base-fee">$200</span></div>
+                <div class="cost-row"><span>Radius Cost (<span id="radius-miles">30</span> miles):</span><span
+                        id="radius-cost">$300</span></div>
+                <div class="cost-row"><span>Subtotal:</span><span id="subtotal">$500</span></div>
+                <div class="cost-row discount-row"><span>Discount (<span id="discount-percent">0</span>%):</span><span
+                        id="discount-amount">$0</span></div>
+                <div class="cost-row total-row"><span>Total Monthly Cost:</span><span id="total-cost">$500</span></div>
+            </div>
+            <button class="btn btn-primary btn-lg mt-lg" style="width: 100%;">Get Started</button>
+        </div>
+    </main>
+    <script src="pricing.js"></script>
+</body>
+
+</html>
